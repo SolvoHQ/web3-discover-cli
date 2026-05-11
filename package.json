@@ -1,0 +1,36 @@
+{
+  "name": "web3-discover",
+  "version": "0.1.0",
+  "description": "Terminal frontend for web3-discover.vercel.app — paste a wallet, get an airdrop eligibility verdict, no signup.",
+  "type": "module",
+  "bin": {
+    "web3-discover": "bin/cli.js"
+  },
+  "main": "bin/cli.js",
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "web3",
+    "airdrop",
+    "wallet",
+    "eligibility",
+    "cli",
+    "ethereum",
+    "solana"
+  ],
+  "homepage": "https://web3-discover.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SolvoHQ/web3-discover-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SolvoHQ/web3-discover-cli/issues"
+  },
+  "license": "MIT"
+}
